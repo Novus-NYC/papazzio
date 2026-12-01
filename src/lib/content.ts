@@ -90,22 +90,8 @@ export const menuPreview = [
 ]
 
 export const specials = [
-  {
-    title: "Martini Monday",
-    subtitle: "Every Monday • All Day",
-    details: ["One complimentary House Vodka or Gin Martini with any entree", "Simple. Classic. Italian.", "Salute to a delicious week ahead"],
-    href: "/specials/martini-monday",
-    cta: "View Martini Monday",
-    image: images.martiniMonday
-  },
-  {
-    title: "Pasta Tuesday",
-    subtitle: "Every Tuesday • All Day",
-    details: ["Any Pasta • House Salad • House Glass of Wine", "$32.95", "Dine-in only. Fradiavolo pasta is not included"],
-    href: "/specials/pasta-tuesday",
-    cta: "View Pasta Tuesday",
-    image: images.pastaTuesday
-  },
+  { title: "Pasta Monday", subtitle: "Monday", details: ["Call for current offer details"], href: "/specials/pasta-monday", cta: "View Pasta Monday", image: images.pastaTuesday },
+  { title: "La Dolce Notte Tuesday Edition", subtitle: "Under construction", details: ["More details coming soon"], href: "/specials/tuesday-edition", cta: "View Tuesday Edition", image: images.pastaTuesday },
   {
     title: "WINEsday",
     subtitle: "Wednesday",
@@ -123,17 +109,9 @@ export const specials = [
     image: images.dolceNotte
   },
   {
-    title: "Sunday Steak Night",
-    subtitle: "$79",
-    details: ["16 oz. Ribeye & Shrimp Scampi", "Appetizer, side, and dessert choices", "Sunday steak special"],
-    href: "/specials/sunday-steak-night",
-    cta: "View Steak Night",
-    image: images.steak
-  },
-  {
     title: "Happy Hour",
     subtitle: "Weekdays 4-7 PM",
-    details: ["50% off all Wine and Beer", "$10 Happy Hour Menu", "Holidays Excluded. Bar Area Only"],
+    details: ["50% off house wine and beer", "$10 Happy Hour Menu", "Holidays Excluded. Bar Area Only"],
     href: "/specials/happy-hour",
     cta: "View Happy Hour",
     image: images.happyHour
@@ -167,7 +145,7 @@ export const featuredSpecials = [
   {
     title: "Happy Hour",
     subtitle: "Weekday Happy Hour",
-    description: "Weekday bar-area specials with 50% off wine and beer plus a focused happy hour menu.",
+    description: "Weekday bar-area specials with 50% off house wine and beer plus a focused happy hour menu.",
     href: "/specials/happy-hour",
     image: images.happyHour
   },
@@ -178,17 +156,11 @@ export const featuredSpecials = [
     href: "/wine-menu",
     image: images.winesday
   },
-  {
-    title: "Sunday Steak Night",
-    subtitle: "Steak & Seafood Special",
-    description: "A Sunday steak-and-seafood dinner built around ribeye, shrimp scampi, and classic sides.",
-    href: "/specials/sunday-steak-night",
-    image: images.steak
-  }
+
 ]
 
 export const moreSpecials = specials.filter((special) =>
-  ["Martini Monday", "Pasta Tuesday", "Takeout Specials"].includes(special.title)
+  ["Pasta Monday", "La Dolce Notte Tuesday Edition", "Takeout Specials"].includes(special.title)
 )
 
 export const galleryImages = [

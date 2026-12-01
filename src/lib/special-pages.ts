@@ -21,52 +21,9 @@ export type SpecialPage = {
   title: string
 }
 
-export const specialPages = [
-  {
-    slug: "martini-monday",
-    eyebrow: "Un brindisi al lunedi",
-    title: "Martini Monday",
-    subtitle: "Who says Mondays have to be ordinary?",
-    image: images.martiniMonday,
-    details: ["Every Monday • All Day", "One complimentary House Vodka or Gin Martini with any entree", "Simple. Classic. Italian."],
-    sections: [
-      {
-        title: "The Offer",
-        items: [
-          "Join the Papazzio family every Monday and let us toast to the start of a beautiful week.",
-          "Order any entree and enjoy a complimentary house vodka or gin martini, our gift to you.",
-          "Come for the martini. Stay for homemade flavors, warm hospitality, and the feeling of dining with family."
-        ]
-      },
-      {
-        title: "Details",
-        items: ["Every Monday • All Day", "One complimentary House Vodka or Gin Martini with any entree.", "Salute to a delicious week ahead!"]
-      }
-    ]
-  },
-  {
-    slug: "pasta-tuesday",
-    eyebrow: "A Tavola",
-    title: "Pasta Tuesday",
-    subtitle: "In Italy, pasta is not just dinner. It is a reason to gather.",
-    image: images.pastaTuesday,
-    details: ["Every Tuesday • All Day", "Any Pasta • House Salad • House Glass of Wine", "$32.95"],
-    note: "Fradiavolo pasta is not included. Dine-in only. Cannot be combined with any other offer, promotion, or holiday special.",
-    sections: [
-      {
-        title: "The Offer",
-        items: [
-          "Every Tuesday, slow down, pour a glass of wine, and enjoy one of life's simplest pleasures.",
-          "Choose any pasta from the menu, accompanied by a crisp house salad and a glass of house wine.",
-          "Fresh ingredients. Traditional recipes. Warm hospitality."
-        ]
-      },
-      {
-        title: "Details",
-        items: ["Every Tuesday • All Day", "Any Pasta • House Salad • House Glass of Wine • $32.95", "Just like Sunday dinner at Nonna's, only on a Tuesday."]
-      }
-    ]
-  },
+export const specialPages: SpecialPage[] = [
+  { slug: "pasta-monday", eyebrow: "Monday", title: "Pasta Monday", subtitle: "Join us for Pasta Monday.", image: images.pastaTuesday, details: ["Mondays", "Call for current offer details."], sections: [] },
+  { slug: "tuesday-edition", eyebrow: "Tuesday", title: "La Dolce Notte Tuesday Edition", subtitle: "Under construction.", image: images.pastaTuesday, details: ["More details coming soon."], sections: [] },
   {
     slug: "winesday",
     eyebrow: "Wednesday",
@@ -133,34 +90,12 @@ export const specialPages = [
     ]
   },
   {
-    slug: "sunday-steak-night",
-    eyebrow: "Sunday",
-    title: "Sunday Steak Night",
-    subtitle: "Sunday Steak Special for $79.",
-    image: images.steak,
-    details: ["$79", "16 oz. Ribeye & Shrimp Scampi", "Select one side from menu", "Personal Promotion"],
-    sections: [
-      {
-        title: "Choose an Appetizer",
-        items: ["Mozzarella in Carrozza", "Meatballs Marinara or Vodka Sauce", "House or Caesar Salad", "Sliced Tomato & Mozzarella"]
-      },
-      {
-        title: "Main Dish",
-        items: ["16 oz. Ribeye", "Shrimp Scampi", "Select one side from menu"]
-      },
-      {
-        title: "Choose a Dessert",
-        items: ["Home-made Cheesecake", "Tiramisu", "Vanilla Ice Cream or Lemon Sorbet"]
-      }
-    ]
-  },
-  {
     slug: "happy-hour",
     eyebrow: "Weekdays 4-7 PM",
     title: "Happy Hour",
-    subtitle: "50% off all wine and beer with a $10 Happy Hour menu.",
+    subtitle: "50% off house wine and beer with a $10 Happy Hour menu.",
     image: images.happyHour,
-    details: ["50% off all Wine and Beer.", "Weekdays 4-7 PM.", "Holidays Excluded.", "Bar Area Only"],
+    details: ["50% off house wine and beer.", "Weekdays 4-7 PM.", "Holidays Excluded.", "Bar Area Only"],
     ctaHref: "/happy-hour-menu",
     ctaLabel: "View Happy Hour Menu",
     sections: [
@@ -187,15 +122,14 @@ export const specialPages = [
     title: "Takeout Specials",
     subtitle: "La Cena da Asporto and Weekdays Family Meal.",
     image: images.takeout,
-    details: ["La Cena da Asporto is takeout only.", "Weekdays Family Meal is $75 for 4-5 portions.", "Family Meal is Monday, Tuesday & Wednesday for take out or delivery."],
+    details: ["La Cena da Asporto is takeout only.", "Weekdays Family Meal is $75 for 4-5 portions.", "Family Meal is Monday through Thursday for take out or delivery."],
     sectionLayout: "single",
     sections: [
       {
-        title: "Takeout Description",
+        title: "La Cena de Asporto (Dinner for Two)",
         items: [
           "La Cena da Asporto is a takeout-only dinner for two.",
           "Choose one appetizer to share and two entrees.",
-          "Fettuccine Alfredo with Shrimp is available as a +$6 upgrade."
         ]
       },
       {
@@ -217,7 +151,6 @@ export const specialPages = [
           "Linguine & Meatballs",
           "Eggplant Parmigiana",
           "Linguine Garlic & Oil",
-          "Fettuccine Alfredo with Shrimp +$6"
         ]
       },
       {
@@ -230,10 +163,10 @@ export const specialPages = [
         ]
       },
       {
-        title: "Weekly Family Meal Description",
+        title: "Weekday Family Meal (Dinner for Four)",
         items: [
           "Weekdays Family Meal is $75 for 4-5 portions.",
-          "Available Monday, Tuesday, and Wednesday for take out or delivery.",
+          "Available Monday through Thursday for take out or delivery.",
           "Holidays excluded. No combining offer."
         ]
       },
@@ -250,11 +183,13 @@ export const specialPages = [
       {
         title: "Weekly Family Meal Mains",
         items: [
+          "Choose One Pasta",
           "Penne alla Vodka",
           "Penne Marinara",
           "Linguine with Garlic & Oil",
           "Rigatoni Fileto Pomodoro",
           "Fettucine Alfredo",
+          "Choose One Protein",
           "Chicken Marsala",
           "Chicken Francese",
           "Chicken Parmesan",
@@ -263,13 +198,7 @@ export const specialPages = [
           "Swap Chicken for Veal or Salmon for +$15"
         ]
       },
-      {
-        title: "Weekly Family Meal Desserts",
-        items: [
-          "Desserts are not listed with the current Weekdays Family Meal offer.",
-          "Ask Papazzio about adding house desserts when placing a takeout or delivery order."
-        ]
-      }
+
     ]
   },
   {
