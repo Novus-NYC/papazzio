@@ -246,6 +246,7 @@ function lineBreaks(content: string, slug: string) {
   let text = content
     .replaceAll("wire racks.Wire", "wire racks. Wire")
     .replaceAll("Gluten-Free:“GF”", "Gluten-Free: “GF”")
+  if (slug === "tray-menu") text = text.replace("Pasta choices: penne or spaghetti.", "Gluten-free pasta choice: penne.")
   if (slug === "happy-hour-menu") text = text.replace("50% off all Wine and Beer", "50% off house wine and beer")
   const sectionHeadings = slug === "wine-menu" ? [...baseSectionHeadings, ...wineSectionHeadings] : baseSectionHeadings
 
