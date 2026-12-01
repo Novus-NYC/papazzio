@@ -86,7 +86,7 @@ export default function HomePage() {
               <div className="about-image-frame">
                 <Photo alt="Papazzio restaurant interior" className="aspect-[5/4]" src={images.diningRoom} />
               </div>
-              <div className="absolute bottom-4 right-4 max-w-[15rem] bg-ink p-4 text-cream sm:-bottom-8 sm:right-8 sm:max-w-sm sm:p-6">
+              <div className="bg-ink p-4 text-cream sm:absolute sm:-bottom-8 sm:right-8 sm:max-w-sm sm:p-6">
                 <p className="font-heading text-3xl font-black leading-tight">Warm brick, white tablecloths, and the neighborhood dining room atmosphere Papazzio is known for.</p>
               </div>
             </div>

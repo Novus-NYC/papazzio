@@ -16,6 +16,7 @@ export default function ContactPage() {
                 <a href={site.phoneHref}>{site.phone}</a>
               </div>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                <a className="button button-gold" href="https://www.opentable.com/papazzio-italian-restaurant" target="_blank" rel="noreferrer">Book on OpenTable<span className="sr-only">, opens in a new tab</span></a>
                 <a className="button button-gold" href={site.phoneHref}>Call {site.phone}</a>
                 <a className="button button-outline-light" href={site.mapsUrl} rel="noreferrer" target="_blank">Get Directions<span className="sr-only">, opens in a new tab</span></a>
               </div>

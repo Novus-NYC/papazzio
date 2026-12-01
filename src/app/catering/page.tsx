@@ -59,7 +59,7 @@ export default function CateringPage() {
               <div className="overflow-hidden rounded-[1.5rem] shadow-2xl shadow-ink/18">
                 <Photo alt="Papazzio event table" className="aspect-[4/5]" src={images.cateringParty} />
               </div>
-              <div className="absolute -bottom-8 left-6 right-6 bg-tomato p-6 text-cream shadow-xl shadow-ink/20">
+              <div className="bg-tomato p-6 text-cream shadow-xl shadow-ink/20 sm:absolute sm:-bottom-8 sm:left-6 sm:right-6">
                 <p className="eyebrow text-gold">Private Events</p>
                 <p className="mt-2 font-heading text-3xl font-black leading-tight">Exclusive occupancy with a guaranteed minimum of 30 people.</p>
               </div>
