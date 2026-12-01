@@ -247,6 +247,7 @@ function lineBreaks(content: string, slug: string) {
   let text = content
     .replaceAll("wire racks.Wire", "wire racks. Wire")
     .replaceAll("Gluten-Free:“GF”", "Gluten-Free: “GF”")
+  if (slug === "happy-hour-menu") text = text.replace("50% off all Wine and Beer", "50% off house wine and beer")
   const sectionHeadings = slug === "wine-menu" ? [...baseSectionHeadings, ...wineSectionHeadings] : baseSectionHeadings
 
   for (const heading of sectionHeadings) {
@@ -398,6 +399,13 @@ function moveGlutenFreePastaNote(sections: MenuSection[]) {
 }
 
 function organizeTrayMenu(sections: MenuSection[]) {
+  sections = sections.map((section) => ({
+    ...section,
+    lines: section.lines.map((line) => ({
+      ...line,
+      title: line.title.replace("Penne Pasta Baked with Creamy Ricotta, Marinara and Melted Mozzarella", "Small/Large").replace("Penne or Spaghetti", "Penne")
+    }))
+  }))
   const trayInformation = sections.find((section) => section.title === "Tray Menu")?.lines ?? []
   const menuSections = sections
     .filter((section) => section.title !== "Tray Menu")
